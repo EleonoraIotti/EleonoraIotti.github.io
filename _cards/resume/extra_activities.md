@@ -2,6 +2,7 @@
 title: extra activities
 zone: right
 order: 40
+more: true
 anchor: extra_teaching   # html id kept from the old page
 ---
 It has been a pleasure for me to be the co-teacher of the orientation course [*Ragazze Digitali*](https://digitale.regione.emilia-romagna.it/ragazze-digitali) for four editions so far: 2022, 2023, 2025 and 2026. Its name roughly translates as Digital Girls. It is a two-week intensive and practical course on the basics of coding, exclusively dedicated to high-school girls. Girls don't have to know anything about programming, and at the end of the second week they are able to present their own project: a 2D videogame developed using a [personalized Pygame](https://github.com/tomamic/fondinfo). This girl-empowering project is funded by the Emilia-Romagna region.
