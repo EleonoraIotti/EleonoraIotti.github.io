@@ -43,6 +43,7 @@ defaults:
 exclude:
   - old/
   - README.md
+  - NOTES.md
   - Gemfile
   - Gemfile.lock
   - vendor/

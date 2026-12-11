@@ -1,5 +1,5 @@
 # One entry per publication. Cards list them by key, in the order they want:
-#   (in a card) include publications.html keys="key1 key2"  -- see README.md
+#   (in a card) include publications.html keys="key1 key2"
 # Fields: key (unique, no spaces), year, authors, title, url.
 
 # --- packaging / logistics (ACMI) ---

@@ -5,3 +5,6 @@ _site/
 .bundle/
 vendor/
 old/
+
+# private notes (instructions for editing the site), kept only locally
+NOTES.md
