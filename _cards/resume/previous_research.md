@@ -19,3 +19,17 @@ Under the same advisor, I then explored the field of image generation, using GAN
 {: .noindent}
 
 {% include publications.html keys="metalgan_neural_networks applied_sciences metalgan_colorization_iciap adi3_chapter" %}
+
+I collaborated on the CARING project, whose scope was to gain information about organs and possible anomalies in computed tomography scans. The approach we proposed is a geometric-based computer vision system with sub-voxel accuracy. This finding is presented in the following paper:
+{: .noindent}
+
+{% include publications.html keys="caring_cilc" %}
+
+From 2021 to 2024, within a PON research programme, I worked on an industrial project in collaboration with [ACMI Spa](https://www.acmispa.it/). Focus of this project was to introduce Artificial Intelligence as a support for the packaging industry. Purposes were, but not limited to, enhance safety for workers, reduce plastic usage, optimize production lines, simplify and improve human-machine interfaces.
+For this project, I developed a simulation in [Pychrono](https://projectchrono.org/pychrono/) to retrieve dynamic information about pallet stability. The key challenge was to make the model adhere to physical tests.
+The work is summarized in the following papers:
+
+{% include publications.html keys="acmi_aixia acmi_ital_ia" %}
+
+I also coordinated another project with ACMI Spa, whose outcome is a software to manage the whole process of creating a packaging schema. AI is involved in retrieving the best pallet layouts, and in finding the most efficient way of manipulating packages on machine belts.
+Three scholarship students, and two intern and thesis students of the Computer Science degrees, were involved in this project under my supervision.
