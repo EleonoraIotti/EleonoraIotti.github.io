@@ -1,0 +1,134 @@
+# One entry per publication. Cards list them by key, in the order they want:
+#   (in a card) include publications.html keys="key1 key2"
+# Fields: key (unique, no spaces), year, authors, title, url.
+
+# --- packaging / logistics (ACMI) ---
+- key: iotti2023kraft
+  year: 2023
+  authors: "E. Iotti, A. Dal Palù, G. Contesso, F. Bertinelli"
+  title: "Substitute Plastic Film with Kraft Paper in Automatic Pallet Wrapping: An AI Pipeline."
+  url: "https://doi.org/10.1007/978-3-031-27181-6_20"
+
+- key: iotti2023greener
+  year: 2023
+  authors: "E. Iotti, A. Dal Palù, F. Bertinelli, G. Contesso"
+  title: "Towards Greener Logistics: a Multi-Body Simulation to Test Pallet Stability."
+  url: "https://ceur-ws.org/Vol-3486/77.pdf"
+
+# --- CARING ---
+- key: bertini2022caring
+  year: 2022
+  authors: "F. Bertini, A. Dal Palù, F. Fabiano, E. Iotti"
+  title: "CARING for xAI"
+  url: "https://ceur-ws.org/Vol-3204/paper_5.pdf"
+
+# --- JADEL ---
+- key: bergenti2018quantitative
+  year: 2018
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "A Quantitative Assessment of the JADEL Programming Language."
+  url: "https://doi.org/10.1007/978-3-319-93581-2_9"
+
+- key: iotti2018illustrative
+  year: 2018
+  authors: "E. Iotti, F. Bergenti, A. Poggi"
+  title: "An Illustrative Example of the JADEL Programming Language."
+  url: "https://doi.org/10.5220/0006659402820289"
+
+- key: bergenti2017modeldriven
+  year: 2017
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "Agent-Oriented Model-Driven Development for JADE with the JADEL Programming Language."
+  url: "https://doi.org/10.1016/j.cl.2017.06.001"
+
+- key: bergenti2017backtracking
+  year: 2017
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "A Comparison Between Asynchronous Backtracking Pseudocode and its JADEL Implementation."
+  url: "https://doi.org/10.5220/0006205902500258"
+
+- key: bergenti2017semantics
+  year: 2017
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "Overview of a Formal Semantics for the JADEL Programming Language."
+  url: "https://ceur-ws.org/Vol-1867/w10.pdf"
+
+- key: bergenti2016protocols
+  year: 2016
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "Interaction Protocols in the JADEL Programming Language."
+  url: "http://dx.doi.org/10.1145/3001886.3001888"
+
+- key: bergenti2016core
+  year: 2016
+  authors: "F. Bergenti, E. Iotti, A. Poggi"
+  title: "Core Features of an Agent-Oriented Domain-Specific Language for JADE Agents."
+  url: "https://doi.org/10.1007/978-3-319-40159-1_18"
+
+- key: bergenti2016casestudy
+  year: 2016
+  authors: "F. Bergenti, E. Iotti, S. Monica, A. Poggi"
+  title: "A Case Study of the JADEL Programming Language."
+  url: "https://ceur-ws.org/Vol-1664/w15.pdf"
+
+- key: bergenti2015transition
+  year: 2015
+  authors: "F. Bergenti, E. Iotti, A. Poggi"
+  title: "An Outline of the Use of Transition Systems to Formalize JADE Agents and Multi-Agent Systems."
+  url: "https://doi.org/10.3233/IA-150085"
+
+- key: bergenti2015formalization
+  year: 2015
+  authors: "F. Bergenti, E. Iotti, A. Poggi"
+  title: "Outline of a Formalization of JADE Multi-Agent Systems."
+  url: "https://ceur-ws.org/Vol-1382/paper19.pdf"
+
+# --- Jadescript ---
+- key: petrosino2022typesystem
+  year: 2022
+  authors: "G. Petrosino, E. Iotti, S. Monica, F. Bergenti"
+  title: "A Description of the Jadescript Type System."
+  url: "https://doi.org/10.1007/978-3-030-94662-3_13"
+
+- key: iotti2021coordination
+  year: 2021
+  authors: "E. Iotti, G. Petrosino, S. Monica, F. Bergenti"
+  title: "Two Agent-Oriented Programming Approaches Checked Against a Coordination Problem."
+  url: "https://doi.org/10.1007/978-3-030-53036-5_7"
+
+- key: petrosino2021tools
+  year: 2021
+  authors: "G. Petrosino, E. Iotti, S. Monica, F. Bergenti"
+  title: "Prototypes of Productivity Tools for the Jadescript Programming Language."
+  url: "https://ceur-ws.org/Vol-2963/paper4.pdf"
+
+- key: iotti2020robots
+  year: 2020
+  authors: "E. Iotti, G. Petrosino, S. Monica, F. Bergenti"
+  title: "Exploratory Experiments on Programming Autonomous Robots in Jadescript."
+  url: "https://dx.doi.org/10.4204/EPTCS.319.5"
+
+# --- computer vision / GANs (post-doc) ---
+- key: fontanini2020metalgan
+  year: 2020
+  authors: "T. Fontanini, E. Iotti, L. Donati, A. Prati"
+  title: "MetalGAN: Multi-Domain Label-Less Image Synthesis Using cGANs and Meta-Learning."
+  url: "https://doi.org/10.1016/j.neunet.2020.07.031"
+
+- key: donati2019fashion
+  year: 2019
+  authors: "L. Donati, E. Iotti, G. Mordonini, A. Prati"
+  title: "Fashion Product Classification through Deep Learning and Computer Vision."
+  url: "https://doi.org/10.3390/app9071385"
+
+- key: fontanini2019colorization
+  year: 2019
+  authors: "T. Fontanini, E. Iotti, A. Prati"
+  title: "MetalGAN: a Cluster-based Adaptive Training for Few-Shot Adversarial Colorization."
+  url: "https://doi.org/10.1007/978-3-030-30642-7_25"
+
+- key: donati2019creative
+  year: 2019
+  authors: "L. Donati, E. Iotti, A. Prati"
+  title: "Computer Vision for Supporting Fashion Creative Processes."
+  url: "https://doi.org/10.1007/978-3-030-03000-1_1"

@@ -1,0 +1,10 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+old/
+
+# private notes (instructions for editing the site), kept only locally
+NOTES.md

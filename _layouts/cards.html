@@ -1,0 +1,50 @@
+---
+layout: default
+---
+{%- comment -%}
+    Collects the cards of this page (front matter "cards: <name>" of the page,
+    "page: <name>" of each card in _cards/) and lays them out in four zones:
+    top (full width), two independent stacks (left / right), bottom (full width).
+    On phones the two stacks melt into one column ordered by "order".
+{%- endcomment -%}
+{%- assign cards = site.cards | where: "page", page.cards | where_exp: "c", "c.hidden != true" | sort: "order" -%}
+{%- assign top_cards = cards | where: "zone", "top" -%}
+{%- assign left_cards = cards | where: "zone", "left" -%}
+{%- assign right_cards = cards | where: "zone", "right" -%}
+{%- assign bottom_cards = cards | where: "zone", "bottom" -%}
+{%- assign more_cards = cards | where: "more", true -%}
+    <div class="container">
+{{ content }}
+        {%- for card in top_cards %}
+        <div class="row">
+            <div class="col">
+                {% include card.html card=card %}
+            </div>
+        </div>
+        {%- endfor %}
+        <div class="row text-justify card-stacks">
+            <div class="col-sm-6 card-stack">
+                {%- for card in left_cards %}
+                {% include card.html card=card stacked=true %}
+                {%- endfor %}
+            </div>
+            <div class="col-sm-6 card-stack">
+                {%- for card in right_cards %}
+                {% include card.html card=card stacked=true %}
+                {%- endfor %}
+            </div>
+        </div>
+        {%- for card in bottom_cards %}
+        <div class="row">
+            <div class="col">
+                {% include card.html card=card %}
+            </div>
+        </div>
+        {%- endfor %}
+        {%- if more_cards.size > 0 %}
+        <div class="row pt-2">
+            <button class="btn btn-outline-dark btn-custom-collapse collapsed" type="button" data-bs-toggle="collapse" data-bs-target=".multi-collapse" aria-expanded="false" aria-controls="{% for card in more_cards %}multiCollapse-{{ card.anchor | default: card.slug }}{% unless forloop.last %}{{ ' ' }}{% endunless %}{% endfor %}">
+            </button>
+        </div>
+        {%- endif %}
+    </div>

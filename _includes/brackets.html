@@ -1,0 +1,30 @@
+{%- comment -%}
+    The "[ item, item, ... ]" lists (research interests, known languages).
+    Front matter of the card:
+        brackets:
+          - [first item, second item]          # one row
+          - [another row item, ...]            # more rows are stacked inside the brackets
+    A comma is added after every item, as in the original page.
+{%- endcomment -%}
+{%- assign rows = include.rows -%}
+<p class="noindent text-center">
+    <ul class="list-group list-group-horizontal-sm justify-content-center">
+        <li class="list-group-item border-0 text-start align-self-sm-center">[</li>
+{%- if rows.size == 1 %}
+{%- for item in rows[0] %}
+        <li class="list-group-item border-0 ps-5 ps-sm-0">{{ item }},</li>
+{%- endfor %}
+{%- else %}
+        <ul class="list-group justify-content-center">
+{%- for row in rows %}
+            <ul class="list-group list-group-horizontal-sm justify-content-center">
+{%- for item in row %}
+                <li class="list-group-item border-0 ps-5 ps-sm-0">{{ item }},</li>
+{%- endfor %}
+            </ul>
+{%- endfor %}
+        </ul>
+{%- endif %}
+        <li class="list-group-item border-0 text-end align-self-sm-center">]</li>
+    </ul>
+</p>
