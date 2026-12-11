@@ -115,3 +115,22 @@ p.noindent {
     }
 }
 /** --- **/
+
+/** Publications page: the list of one section on two columns of equal height
+    (from sm up); one publication is never split between the columns **/
+.pub-columns {
+    margin-bottom: 1rem;
+}
+
+.pub-columns > .pub-item {
+    margin-bottom: 0;
+    break-inside: avoid;
+}
+
+@media (min-width: 576px) {
+    .pub-columns {
+        column-count: 2;
+        column-gap: 3rem;
+    }
+}
+/** --- **/

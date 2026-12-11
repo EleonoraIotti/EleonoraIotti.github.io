@@ -1,7 +1,7 @@
 ---
 title: international conferences
-zone: right
+zone: top
 order: 20
 collapse_mobile: false
 ---
-{% include publications.html type="international-conference" venue=true %}
+{% include publications.html type="international-conference" venue=true columns=true %}

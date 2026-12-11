@@ -1,7 +1,7 @@
 ---
 title: journal articles
-zone: left
+zone: top
 order: 10
 collapse_mobile: false
 ---
-{% include publications.html type="journal" venue=true %}
+{% include publications.html type="journal" venue=true columns=true %}

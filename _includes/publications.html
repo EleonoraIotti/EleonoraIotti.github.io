@@ -5,6 +5,8 @@
         keys="key1 key2"   the publications to show, in this order
         type="journal"     instead of keys: all publications of that type, in file order
         venue=true         also show the venue after the title (publications page)
+        columns=true       spread the list over two columns of equal height (from sm up);
+                           one publication is never split between the columns
     Inside a card (Markdown) it goes on its own line, with a blank line before and after.
     Card front matter alternative:  pubs: [key1, key2]   (rendered after the text)
 {%- endcomment -%}
@@ -20,8 +22,15 @@
 {%- endif -%}
 {%- endfor -%}
 {%- endif %}
+{%- if include.columns %}
+<div class="pub-columns">
+{%- else %}
 <dl class="row">
+{%- endif %}
 {%- for pub in pubs %}
+{%- if include.columns %}
+<dl class="row pub-item">
+{%- endif %}
     <dt class="col-lg-1">{{ pub.year }}</dt>
     <dd class="col-lg-11">
         {% if pub.editors %}{{ pub.editors }} (eds.){% else %}{{ pub.authors }}{% endif %}:
@@ -30,5 +39,12 @@
         {{ pub.venue | escape }}.
         {%- endif %}
     </dd>
-{%- endfor %}
+{%- if include.columns %}
 </dl>
+{%- endif %}
+{%- endfor %}
+{%- if include.columns %}
+</div>
+{%- else %}
+</dl>
+{%- endif %}
