@@ -11,6 +11,6 @@ Some intern students of the Computer Science degree, and two scholarship student
 
 I collaborate on the CARING project, whose scope is to gain information about organs and possible anomalies in computed tomography scans. The approach we proposed is a geometric-based computer vision system with sub-voxel accuracy. This finding is presented in the following paper:
 
-{% include publications.html keys="bertini2022caring" %}
+{% include publications.html keys="caring_cilc" %}
 
 Future expected developments involve the use of ontologies and logic programming to provide feedback to medical doctors.

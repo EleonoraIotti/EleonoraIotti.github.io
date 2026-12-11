@@ -29,8 +29,9 @@ defaults:
       more: false           # true = hidden behind the global "+ show more" button
       collapse_mobile: true # true = "+ show more" link under the card on phones
       hidden: false         # true = card not rendered at all
-  # The folder decides the page: _cards/home/ -> index.html, _cards/resume/ -> cv.html
-  # (each page says which cards it shows with "cards: home" / "cards: resume").
+  # The folder decides the page: _cards/home/ -> index.html, _cards/resume/ -> cv.html,
+  # _cards/publications/ -> publications.html
+  # (each page says which cards it shows with "cards: home" / "cards: resume" / ...).
   - scope:
       path: "_cards/home"
     values:
@@ -39,6 +40,10 @@ defaults:
       path: "_cards/resume"
     values:
       page: resume
+  - scope:
+      path: "_cards/publications"
+    values:
+      page: publications
 
 exclude:
   - old/
@@ -50,3 +55,4 @@ exclude:
   - .bundle/
   - .jekyll-cache/
   - .sass-cache/
+  - tools/

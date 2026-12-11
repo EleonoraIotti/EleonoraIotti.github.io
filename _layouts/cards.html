@@ -22,6 +22,7 @@ layout: default
             </div>
         </div>
         {%- endfor %}
+        {%- if left_cards.size > 0 or right_cards.size > 0 %}
         <div class="row text-justify card-stacks">
             <div class="col-sm-6 card-stack">
                 {%- for card in left_cards %}
@@ -34,6 +35,7 @@ layout: default
                 {%- endfor %}
             </div>
         </div>
+        {%- endif %}
         {%- for card in bottom_cards %}
         <div class="row">
             <div class="col">

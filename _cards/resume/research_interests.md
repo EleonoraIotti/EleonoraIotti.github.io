@@ -4,8 +4,10 @@ zone: top
 order: 10
 collapse_mobile: false
 brackets:
-  - - deep neural networks
+  - - large language models and code verification
+    - deep neural networks
+    - computer vision
+    - physics-based simulation
     - multi agent systems
     - formal specifications of programming languages
-    - applications of artificial intelligence
 ---
