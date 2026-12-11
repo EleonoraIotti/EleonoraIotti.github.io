@@ -97,3 +97,21 @@ p.noindent {
     transition: all .2s linear;
 }
 /** --- **/
+
+/** Card stacks: two independent columns of cards (from sm up),
+    a single column ordered by "order" on phones **/
+@media (max-width: 575.98px) {
+    .card-stack {
+        display: contents;
+    }
+
+    .card-stack > .stack-card {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        padding-right: calc(var(--bs-gutter-x) * .5);
+        padding-left: calc(var(--bs-gutter-x) * .5);
+        margin-top: var(--bs-gutter-y);
+    }
+}
+/** --- **/

@@ -1,0 +1,43 @@
+title: Eleonora Iotti
+
+# Keep the text exactly as written: no curly quotes, no automatic
+# "..." -> ellipsis or "--" -> dash conversions.
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+  typographic_symbols:
+    hellip: "..."
+    mdash: "---"
+    ndash: "--"
+    laquo: "<<"
+    raquo: ">>"
+    laquo_space: "<< "
+    raquo_space: " >>"
+
+# One Markdown file per card (section). Cards are not pages:
+# they are collected by the "cards" layout of index.html and cv.html.
+collections:
+  cards:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+      type: cards
+    values:
+      zone: left            # top | left | right | bottom
+      order: 100            # sorting inside the zone + reading order on phones
+      more: false           # true = hidden behind the global "+ show more" button
+      collapse_mobile: true # true = "+ show more" link under the card on phones
+      hidden: false         # true = card not rendered at all
+
+exclude:
+  - old/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - base_template.html
+  - research/solver.js
+  - vendor/
+  - .bundle/
+  - .jekyll-cache/
+  - .sass-cache/

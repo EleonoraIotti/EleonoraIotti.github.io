@@ -1,0 +1,42 @@
+{%- comment -%}
+    One card. Usage: include card.html card=CARD stacked=true (stacked: card inside a left/right stack)
+    - the card id is the file name (e.g. current_research), or "anchor:" in front matter
+    - Markdown links get class="link-dark" target="blank" like the hand-written ones
+    - *italic* is rendered as <i>, and the first paragraph gets class="noindent"
+{%- endcomment -%}
+{%- assign c = include.card -%}
+{%- assign cid = c.anchor | default: c.slug -%}
+{%- capture body -%}
+{{ c.content }}
+{%- if c.pubs %}
+{% include publications.html keys=c.pubs %}
+{%- endif %}
+{%- if c.brackets %}
+{% include brackets.html rows=c.brackets %}
+{%- endif %}
+{%- endcapture -%}
+{%- assign body = body
+    | replace: '<a href="', '<a class="link-dark" target="blank" href="'
+    | replace: '<em>', '<i>' | replace: '</em>', '</i>'
+    | replace_first: '<p>', '<p class="noindent">' -%}
+<div class="stack-card"{% if include.stacked %} style="order: {{ c.order }};"{% endif %}>
+{%- if c.more %}
+<div id="multiCollapse-{{ cid }}" class="collapse multi-collapse">
+{%- endif %}
+<h3 class="title-serif">
+    {% if c.link %}<a href="{{ c.link }}" class="link-dark" role="button">. {{ c.title }}</a>{% else %}. {{ c.title }}{% endif %}
+</h3>
+{%- if c.collapse_mobile %}
+<div id="{{ cid }}" class="collapse d-sm-block three-rows">
+{{ body }}
+</div>
+<p class="text-end d-sm-none">
+    <a href="#{{ cid }}" class="btn-custom-collapse collapsed link-dark" data-bs-toggle="collapse" role="button" aria-expanded="false" aria-controls="{{ cid }}"></a>
+</p>
+{%- else %}
+{{ body }}
+{%- endif %}
+{%- if c.more %}
+</div>
+{%- endif %}
+</div>

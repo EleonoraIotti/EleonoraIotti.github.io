@@ -1,0 +1,21 @@
+{%- comment -%}
+    List of publications taken from _data/publications.yml, in the given order.
+    Usage inside a card (Markdown), on its own line with a blank line before and after:
+        (curly-brace percent) include publications.html keys="key1 key2 key3" (percent curly-brace)  -- see README.md
+    or in the card front matter:  pubs: [key1, key2]   (rendered after the text)
+{%- endcomment -%}
+{%- assign keys = include.keys | join: " " | split: " " -%}
+<dl class="row">
+{%- for key in keys %}
+{%- assign pub = site.data.publications | where: "key", key | first %}
+{%- if pub %}
+    <dt class="col-lg-1">{{ pub.year }}</dt>
+    <dd class="col-lg-11">
+        {{ pub.authors }}:
+        <a class="link-dark" target="blank" href="{{ pub.url }}"><i>{{ pub.title }}</i></a>
+    </dd>
+{%- else %}
+    <!-- WARNING: publication "{{ key }}" not found in _data/publications.yml -->
+{%- endif %}
+{%- endfor %}
+</dl>
