@@ -2,7 +2,7 @@
 title: other recent research
 anchor: side_projects
 zone: left
-order: 30
+order: 35
 more: true
 hidden: false
 ---

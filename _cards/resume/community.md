@@ -1,7 +1,7 @@
 ---
 title: community
 zone: right
-order: 35          # after current teaching (20), before extra activities (40)
+order: 30          # after current teaching (20), before extra activities (40)
 more: false
 ---
 I've been on the programme committees of IJCAI (2026, 2027), ECAI (2024, 2025) and AAAI (2023–2025), of the Doctoral Consortium of ICLP (2024–2026), of CILC 2021 and of ACEC 2021. Since 2018, I've also reviewed papers for several international journals, such as *Frontiers in Artificial Intelligence*, *Frontiers in Computer Science*, *The Visual Computer* and *The Computer Journal*.
