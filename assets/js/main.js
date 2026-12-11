@@ -20,6 +20,64 @@ function toggle_zoom() {
 
 }
 
+/** Global "+ show more": while the hidden cards open, scroll smoothly to the
+    first of them (just below the sticky header), so the opening is visible
+    instead of happening below the bottom of the screen. "- show less" is unchanged. **/
+var show_more_pending = false;
+
+function follow_show_more(event) {
+
+    // Bootstrap fires "show.bs.collapse" once per opening card: react only to the
+    // cards of the global button (.multi-collapse), and only once per click
+    if (!event.target.classList.contains('multi-collapse') || show_more_pending) {
+        return;
+    }
+    show_more_pending = true;
+
+    // next frame: Bootstrap has started the opening, the cards are displayed with height 0
+    requestAnimationFrame(function () {
+
+        show_more_pending = false;
+
+        var tops = Array.from(document.querySelectorAll('.multi-collapse')).map(function (el) {
+            return el.getBoundingClientRect().top;
+        });
+
+        if (tops.length === 0) {
+            return;
+        }
+
+        var header = document.querySelector('.sticky-top.top60');
+        // the sticky header can be scrolled away on long pages: never use a negative offset
+        var offset = (header ? Math.max(header.getBoundingClientRect().bottom, 0) : 0) + 8;
+
+        var start = window.scrollY;
+        var target = start + Math.min.apply(null, tops) - offset;
+        var duration = 450;
+        var t0 = null;
+
+        // scroll frame by frame: the page grows while the cards open,
+        // so a single smooth scroll would stop at the old end of the page
+        function step(now) {
+            if (t0 === null) {
+                t0 = now;
+            }
+            var p = Math.min((now - t0) / duration, 1);
+            var ease = p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2;
+            window.scrollTo({ top: start + (target - start) * ease, behavior: 'instant' });
+            if (p < 1) {
+                requestAnimationFrame(step);
+            }
+        }
+
+        if (Math.abs(target - start) > 1) {
+            requestAnimationFrame(step);
+        }
+
+    });
+
+}
+
 function main() {
 
     console.log("********************");
@@ -32,6 +90,8 @@ function main() {
     document.getElementById('avatar').addEventListener('touchstart', toggle_zoom);
     // document.getElementById('avatar').addEventListener('touchstart', zoom_in);
     // document.getElementById('avatar').addEventListener('touchend', zoom_out);
+
+    document.addEventListener('show.bs.collapse', follow_show_more);
 
 }
 
