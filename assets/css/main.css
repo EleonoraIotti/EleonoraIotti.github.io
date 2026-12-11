@@ -3,12 +3,13 @@
 body {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif !important;
     /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif !important; */
-    margin: 30px auto;
+    margin: 30px auto 0;
 }
 
 .a4paper {
     max-width: 1123px !important;
-    max-height: 1587px !important;
+    /* no max-height: the body must be as long as the page,
+       or the sticky header stops sticking on long pages */
 }
 
 * {
