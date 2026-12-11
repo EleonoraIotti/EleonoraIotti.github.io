@@ -1,6 +1,6 @@
 ---
 title: international conferences
-zone: top
+zone: right
 order: 20
 collapse_mobile: false
 ---

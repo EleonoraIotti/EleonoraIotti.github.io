@@ -1,6 +1,6 @@
 ---
 title: journal articles
-zone: top
+zone: left
 order: 10
 collapse_mobile: false
 ---
