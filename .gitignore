@@ -8,3 +8,7 @@ old/
 
 # private notes (instructions for editing the site), kept only locally
 NOTES.md
+
+# local preview only (GitHub Pages uses its own gem versions)
+Gemfile
+Gemfile.lock
