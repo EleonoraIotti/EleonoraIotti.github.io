@@ -1,6 +1,6 @@
 ---
 title: education
-zone: left
+zone: right
 order: 70
 more: true
 ---

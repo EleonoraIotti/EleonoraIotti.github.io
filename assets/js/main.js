@@ -24,12 +24,22 @@ function toggle_zoom() {
     first of them (just below the sticky header), so the opening is visible
     instead of happening below the bottom of the screen. "- show less" is unchanged. **/
 var show_more_pending = false;
+var SHOW_MORE_DURATION = 700; // ms: opening of the hidden cards and scroll (Bootstrap default: 350)
 
 function follow_show_more(event) {
 
-    // Bootstrap fires "show.bs.collapse" once per opening card: react only to the
-    // cards of the global button (.multi-collapse), and only once per click
-    if (!event.target.classList.contains('multi-collapse') || show_more_pending) {
+    // react only to the cards of the global button (.multi-collapse)
+    if (!event.target.classList.contains('multi-collapse')) {
+        return;
+    }
+
+    // slower opening, so that tall cards visibly unroll; Bootstrap reads this
+    // duration right after this event. Removed when the card is open (see main),
+    // so "- show less" keeps its usual speed.
+    event.target.style.transitionDuration = SHOW_MORE_DURATION + 'ms';
+
+    // Bootstrap fires "show.bs.collapse" once per opening card: scroll only once per click
+    if (show_more_pending) {
         return;
     }
     show_more_pending = true;
@@ -53,7 +63,7 @@ function follow_show_more(event) {
 
         var start = window.scrollY;
         var target = start + Math.min.apply(null, tops) - offset;
-        var duration = 450;
+        var duration = SHOW_MORE_DURATION;
         var t0 = null;
 
         // scroll frame by frame: the page grows while the cards open,
@@ -92,6 +102,9 @@ function main() {
     // document.getElementById('avatar').addEventListener('touchend', zoom_out);
 
     document.addEventListener('show.bs.collapse', follow_show_more);
+    document.addEventListener('shown.bs.collapse', function (event) {
+        event.target.style.transitionDuration = '';
+    });
 
 }
 
