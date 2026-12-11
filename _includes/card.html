@@ -26,7 +26,10 @@
 <h3 class="title-serif">
     {% if c.link %}<a href="{{ c.link }}" class="link-dark" role="button">. {{ c.title }}</a>{% else %}. {{ c.title }}{% endif %}
 </h3>
-{%- if c.collapse_mobile %}
+{%- assign body_text = body | strip -%}
+{%- if body_text == "" %}
+{%- comment %} title-only card (e.g. the links on the home page): no body, no "+ show more" {% endcomment %}
+{%- elsif c.collapse_mobile %}
 <div id="{{ cid }}" class="collapse d-sm-block three-rows">
 {{ body }}
 </div>
