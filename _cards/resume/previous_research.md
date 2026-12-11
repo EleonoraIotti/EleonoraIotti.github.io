@@ -1,5 +1,4 @@
 ---
-page: resume
 title: previous research
 zone: left
 order: 50

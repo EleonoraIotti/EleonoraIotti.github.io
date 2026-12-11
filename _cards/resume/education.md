@@ -1,5 +1,4 @@
 ---
-page: resume
 title: education
 zone: left
 order: 70

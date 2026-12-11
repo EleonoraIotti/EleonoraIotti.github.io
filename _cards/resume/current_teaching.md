@@ -1,5 +1,4 @@
 ---
-page: resume
 title: current teaching
 zone: right
 order: 20

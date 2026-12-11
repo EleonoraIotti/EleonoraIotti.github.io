@@ -1,5 +1,4 @@
 ---
-page: resume
 title: more
 zone: right
 order: 80

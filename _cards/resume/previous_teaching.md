@@ -1,5 +1,4 @@
 ---
-page: resume
 title: previous teaching
 zone: right
 order: 60

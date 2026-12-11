@@ -1,5 +1,4 @@
 ---
-page: index
 title: lectures' materials
 link: ./teaching/nat_ded.html
 zone: right

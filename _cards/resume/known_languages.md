@@ -1,5 +1,4 @@
 ---
-page: resume
 title: known languages
 zone: bottom
 order: 10

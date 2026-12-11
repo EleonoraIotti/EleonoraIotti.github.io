@@ -1,5 +1,4 @@
 ---
-page: resume
 title: research interests
 zone: top
 order: 10

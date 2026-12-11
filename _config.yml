@@ -29,14 +29,22 @@ defaults:
       more: false           # true = hidden behind the global "+ show more" button
       collapse_mobile: true # true = "+ show more" link under the card on phones
       hidden: false         # true = card not rendered at all
+  # The folder decides the page: _cards/home/ -> index.html, _cards/resume/ -> cv.html
+  # (each page says which cards it shows with "cards: home" / "cards: resume").
+  - scope:
+      path: "_cards/home"
+    values:
+      page: home
+  - scope:
+      path: "_cards/resume"
+    values:
+      page: resume
 
 exclude:
   - old/
   - README.md
   - Gemfile
   - Gemfile.lock
-  - base_template.html
-  - research/solver.js
   - vendor/
   - .bundle/
   - .jekyll-cache/

@@ -19,17 +19,18 @@ bundle exec jekyll serve    # then open http://localhost:4000
 | how cards are placed on a page | `_layouts/cards.html` |
 | markup of one card | `_includes/card.html` |
 | home page / résumé page | `index.html` / `cv.html` (front matter only) |
-| one file per section (card) | `_cards/index/*.md`, `_cards/resume/*.md` |
+| one file per section (card) | `_cards/home/*.md` (home), `_cards/resume/*.md` (résumé) |
 | publications | `_data/publications.yml` |
+| style, script, images | `assets/css/`, `assets/js/`, `assets/img/` |
 | natural deduction tool (copied as is) | `teaching/` |
 
 ## Add a card
 
-Create a Markdown file in `_cards/resume/` (or `_cards/index/` for the home page):
+Create a Markdown file in `_cards/resume/` (or `_cards/home/` for the home page).
+The folder decides the page (see `defaults` in `_config.yml`):
 
 ```markdown
 ---
-page: resume        # index | resume: which page shows the card
 title: new section  # shown as ". new section"
 zone: left          # top | left | right | bottom
 order: 90           # order inside the zone, and reading order on phones
@@ -77,5 +78,5 @@ Set `hidden: true` (or `false`) in the card front matter.
 
 ## Show the natural deduction tool on the home page
 
-In `_cards/index/lectures.md` change `hidden: true` to `hidden: false`.
+In `_cards/home/lectures.md` change `hidden: true` to `hidden: false`.
 The tool itself (`teaching/`) has no front matter and is copied by Jekyll unchanged.

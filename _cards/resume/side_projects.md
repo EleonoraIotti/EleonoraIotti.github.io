@@ -1,5 +1,4 @@
 ---
-page: resume
 title: side projects
 zone: left
 order: 30

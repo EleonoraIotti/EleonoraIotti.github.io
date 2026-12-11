@@ -1,5 +1,4 @@
 ---
-page: resume
 title: extra activities
 zone: right
 order: 40
