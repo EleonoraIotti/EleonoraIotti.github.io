@@ -3,6 +3,7 @@
     - the card id is the file name (e.g. current_research), or "anchor:" in front matter
     - Markdown links get class="link-dark" target="blank" like the hand-written ones
     - *italic* is rendered as <i>, and the first paragraph gets class="noindent"
+    - "notitle: true" in front matter hides the title (Jekyll invents one from the file name otherwise)
 {%- endcomment -%}
 {%- assign c = include.card -%}
 {%- assign cid = c.anchor | default: c.slug -%}
@@ -23,9 +24,11 @@
 {%- if c.more %}
 <div id="multiCollapse-{{ cid }}" class="collapse multi-collapse">
 {%- endif %}
+{%- unless c.notitle %}
 <h3 class="title-serif">
     {% if c.link %}<a href="{{ c.link }}" class="link-dark" role="button">. {{ c.title }}</a>{% else %}. {{ c.title }}{% endif %}
 </h3>
+{%- endunless %}
 {%- assign body_text = body | strip -%}
 {%- if body_text == "" %}
 {%- comment %} title-only card (e.g. the links on the home page): no body, no "+ show more" {% endcomment %}
